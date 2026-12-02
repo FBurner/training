@@ -85,6 +85,9 @@ const IMG = {
 // Full-URL overrides (Wikimedia Commons) for exercises the free-exercise-db
 // lacks a correct photo for. Special:FilePath is a stable hotlinkable redirect.
 const IMG_URL = {
+  // Beine cooldown: image 1 shows the actual stretch position
+  ls1: 'https://cdn.jsdelivr.net/gh/yuhonas/free-exercise-db@main/exercises/On_Your_Side_Quad_Stretch/1.jpg',
+  ls5: 'https://cdn.jsdelivr.net/gh/yuhonas/free-exercise-db@main/exercises/Ankle_On_The_Knee/1.jpg',
   // dumbbell RDL: image 1 shows the hinged position (image 0 is just standing)
   l8: 'https://cdn.jsdelivr.net/gh/yuhonas/free-exercise-db@main/exercises/Stiff-Legged_Dumbbell_Deadlift/1.jpg',
   // two-hand kettlebell hinge (back-swing) = the KB deadlift/RDL position
