@@ -78,7 +78,7 @@ const IMG = {
   // k5 (KB deadlift) and k6 (farmer's walk) have no correct photo in the
   // dataset -> intentionally fall back to the accurate SVG diagram.
   // Glute bridge / floor hip thrust (activation + warm-up)
-  m_act1: 'Butt_Lift_(Bridge)', m_act4: 'Butt_Lift_(Bridge)', lw1: 'Butt_Lift_(Bridge)', l9: 'Pull_Through', l10: 'Hyperextensions_Back_Extensions', lw5: 'Side_Bridge', lw6: 'Dead_Bug', lw3: 'Monster_Walk', ls2: 'Standing_Hamstring_and_Calf_Stretch', ls3: 'Calf_Stretch_Hands_Against_Wall', ls4: 'Kneeling_Hip_Flexor', kw3: 'Monster_Walk', m_act3: 'Monster_Walk', kw1: 'Butt_Lift_(Bridge)',
+  m_act1: 'Butt_Lift_(Bridge)', m_act4: 'Butt_Lift_(Bridge)', lw1: 'Butt_Lift_(Bridge)', l9: 'Pull_Through', l10: 'Hyperextensions_Back_Extensions', lw5: 'Side_Bridge', lw6: 'Dead_Bug', lw3: 'Monster_Walk', lw7: 'Recumbent_Bike', lw8: 'Front_Leg_Raises', lw9: 'Goblet_Squat', ls2: 'Standing_Hamstring_and_Calf_Stretch', ls3: 'Calf_Stretch_Hands_Against_Wall', ls4: 'Kneeling_Hip_Flexor', kw3: 'Monster_Walk', m_act3: 'Monster_Walk', kw1: 'Butt_Lift_(Bridge)',
   // Other mobility/warm-up items have no reliable free photo -> SVG diagram.
 };
 
