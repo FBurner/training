@@ -40,7 +40,7 @@ const IMG = {
   r3: 'Face_Pull',
   r4: 'Bent_Over_One-Arm_Long_Bar_Row',
   r5: 'Reverse_Machine_Flyes',
-  r6: 'Hyperextensions_(Back_Extensions)',
+  r6: 'Hyperextensions_Back_Extensions',
   l1: 'Leg_Press',
   l2: 'Leg_Extensions',
   l3: 'Seated_Leg_Curl',
@@ -72,19 +72,21 @@ const IMG = {
   // Full Body Pairs day — best-effort; farmer's carry (x8) falls back to placeholder
   x1: 'Romanian_Deadlift', x2: 'Pullups', x3: 'Barbell_Bench_Press_-_Medium_Grip', x4: 'Barbell_Hip_Thrust', x5: 'Dumbbell_Shoulder_Press', x6: 'Leg_Press', x7: 'Face_Pull', x9: 'Plank',
   // Upper Body day
-  u1: 'Barbell_Bench_Press_-_Medium_Grip', u2: 'Wide-Grip_Lat_Pulldown', u3: 'Dumbbell_Shoulder_Press', u4: 'Seated_Cable_Rows', u5: 'Dumbbell_Bicep_Curl', u6: 'Triceps_Pushdown', u7: 'Hyperextensions_(Back_Extensions)',
+  u1: 'Barbell_Bench_Press_-_Medium_Grip', u2: 'Wide-Grip_Lat_Pulldown', u3: 'Dumbbell_Shoulder_Press', u4: 'Seated_Cable_Rows', u5: 'Dumbbell_Bicep_Curl', u6: 'Triceps_Pushdown', u7: 'Hyperextensions_Back_Extensions',
   // Schulter & Nacken day — best-effort; neck isometrics/Y-raise/external rotation fall back to placeholder
   sd1: 'Face_Pull', sd2: 'Reverse_Machine_Flyes', sd3: 'Standing_Low-Pulley_Deltoid_Raise', sd4: 'External_Rotation_with_Cable', sd6: 'Dumbbell_Shrug', sd7: 'Isometric_Neck_Exercise_-_Sides',
   // k5 (KB deadlift) and k6 (farmer's walk) have no correct photo in the
   // dataset -> intentionally fall back to the accurate SVG diagram.
   // Glute bridge / floor hip thrust (activation + warm-up)
-  m_act1: 'Butt_Lift_(Bridge)', m_act4: 'Butt_Lift_(Bridge)', lw1: 'Butt_Lift_(Bridge)', kw1: 'Butt_Lift_(Bridge)',
+  m_act1: 'Butt_Lift_(Bridge)', m_act4: 'Butt_Lift_(Bridge)', lw1: 'Butt_Lift_(Bridge)', l9: 'Pull_Through', l10: 'Hyperextensions_Back_Extensions', lw5: 'Side_Bridge', lw6: 'Dead_Bug', kw1: 'Butt_Lift_(Bridge)',
   // Other mobility/warm-up items have no reliable free photo -> SVG diagram.
 };
 
 // Full-URL overrides (Wikimedia Commons) for exercises the free-exercise-db
 // lacks a correct photo for. Special:FilePath is a stable hotlinkable redirect.
 const IMG_URL = {
+  // dumbbell RDL: image 1 shows the hinged position (image 0 is just standing)
+  l8: 'https://cdn.jsdelivr.net/gh/yuhonas/free-exercise-db@main/exercises/Stiff-Legged_Dumbbell_Deadlift/1.jpg',
   // two-hand kettlebell hinge (back-swing) = the KB deadlift/RDL position
   k5: 'https://commons.wikimedia.org/wiki/Special:FilePath/Kettlebell_swing_with_arms_extended_upon_back_swing.jpg?width=640',
   // real kettlebell farmer's walk (Commons only has a video, no still)
